@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1"
+    data-diagram-type="CLASS" style="width:310px;height:285px;background:#FFFFFF;" width="310px"
+    height="285px" viewBox="0 0 310 285" zoomAndPan="magnify" preserveAspectRatio="none"
+    contentStyleType="text/css">
+    <?plantuml 1.2026.9beta4?>
+    <defs />
+    <g font-family="sans-serif" lengthAdjust="spacing">
+        <g class="entity" data-qualified-name="obj5" id="ent0001" data-source-line="2">
+            <rect x="129.69" y="7" width="46.45" height="36.297" fill="#F1F1F1"
+                style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5" />
+            <text x="136.69" y="21.995" fill="#000" font-size="14" textLength="32.45">Print</text>
+            <line x1="130.69" y1="27.297" x2="175.14" y2="27.297"
+                style="stroke:#181818;stroke-width:0.5;" />
+        </g>
+        <g class="entity" data-qualified-name="obj6" id="ent0002" data-source-line="5">
+            <rect x="96.56" y="104.29" width="112.721" height="44.594" fill="#F1F1F1"
+                style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5" />
+            <text x="116.464" y="119.285" fill="#000" font-size="14" textLength="72.912">Arithmetic</text>
+            <line x1="97.56" y1="124.587" x2="208.281" y2="124.587"
+                style="stroke:#181818;stroke-width:0.5;" />
+            <text x="102.56" y="141.582" fill="#000" font-size="14" textLength="100.721">operator =
+                "*"</text>
+        </g>
+        <g class="entity" data-qualified-name="obj7" id="ent0003" data-source-line="9">
+            <rect x="7" y="225.89" width="129.838" height="44.594" fill="#F1F1F1"
+                style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5" />
+            <text x="43.034" y="240.885" fill="#000" font-size="14" textLength="57.771">Variable</text>
+            <line x1="8" y1="246.187" x2="135.838" y2="246.187"
+                style="stroke:#181818;stroke-width:0.5;" />
+            <text x="13" y="263.182" fill="#000" font-size="14" textLength="117.838">name = "height"</text>
+        </g>
+        <g class="entity" data-qualified-name="obj8" id="ent0004" data-source-line="13">
+            <rect x="172.02" y="225.89" width="123.802" height="44.594" fill="#F1F1F1"
+                style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5" />
+            <text x="205.036" y="240.885" fill="#000" font-size="14" textLength="57.771">Variable</text>
+            <line x1="173.02" y1="246.187" x2="294.822" y2="246.187"
+                style="stroke:#181818;stroke-width:0.5;" />
+            <text x="178.02" y="263.182" fill="#000" font-size="14" textLength="111.802">name =
+                "width"</text>
+        </g><!--reverse
+        link obj5 to obj6-->
+        <g class="link" data-entity-1="ent0001" data-entity-2="ent0002" id="lnk5"
+            data-source-line="18" data-link-type="composition">
+            <path d="M152.92,55.47 C152.92,72.27 152.92,85.82 152.92,103.96"
+                style="stroke:#181818;stroke-width:1;" fill="none" id="obj5-backto-obj6"
+                codeLine="18" />
+            <polygon points="152.92,43.47,148.92,49.47,152.92,55.47,156.92,49.47,152.92,43.47"
+                fill="#181818"
+                style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;" />
+        </g><!--reverse
+        link obj6 to obj7-->
+        <g class="link" data-entity-1="ent0002" data-entity-2="ent0003" id="lnk6"
+            data-source-line="21" data-link-type="composition">
+            <path d="M131.52,159.185 C116.84,180.855 101.12,204.07 86.48,225.69"
+                style="stroke:#181818;stroke-width:1;" fill="none" id="obj6-backto-obj7"
+                codeLine="21" />
+            <polygon
+                points="138.25,149.25,131.573,151.974,131.52,159.185,138.197,156.461,138.25,149.25"
+                fill="#181818"
+                style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;" />
+            <text x="118.92" y="191.957" fill="#000" font-size="13" textLength="21.284">left</text>
+        </g><!--reverse
+        link obj6 to obj8-->
+        <g class="link" data-entity-1="ent0002" data-entity-2="ent0004" id="lnk7"
+            data-source-line="23" data-link-type="composition">
+            <path d="M174.32,159.185 C189,180.855 204.72,204.07 219.36,225.69"
+                style="stroke:#181818;stroke-width:1;" fill="none" id="obj6-backto-obj8"
+                codeLine="23" />
+            <polygon
+                points="167.59,149.25,167.643,156.461,174.32,159.185,174.267,151.974,167.59,149.25"
+                fill="#181818"
+                style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;" />
+            <text x="198.92" y="191.957" fill="#000" font-size="13" textLength="30.545">right</text>
+        </g>
+        <?plantuml-src VS_12e9040RW-pp5u4KGFAOITEW9YWxTLntRYNKtrWaFqRktMYOPDSUV_uD_OjoLPwe4QwgCyahOMUnPD5g73PEfEt3FHhJtR2L2rM58LWWG_yGBkVKXR4cucdY6Dy1mxaB1EOyRZ988xl0sH-LPbOOcaR-4LIqDRKryqlAN50lISorw534UoCnxtLNGg98CZ9ybQJfk_EhDfMmgvRX6Gut0Hrg4r0_x7W00?>
+    </g>
+</svg>
